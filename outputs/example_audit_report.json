@@ -1,0 +1,140 @@
+{
+  "entry_count": 7,
+  "entries": [
+    {
+      "operation": "fill_missing_values",
+      "timestamp": "2026-12-09T12:19:40",
+      "column": "income",
+      "parameters": {
+        "column": "income",
+        "strategy": "median",
+        "fill_value": 6250.0,
+        "affected_columns": [
+          "income"
+        ]
+      },
+      "rows_before": 15,
+      "rows_after": 15,
+      "affected_rows": 1,
+      "affected_values": 1,
+      "description": "Wypełniono 1 braków w kolumnie „income” strategią „median” (wartość: 6250.0)."
+    },
+    {
+      "operation": "fill_missing_values",
+      "timestamp": "2026-12-09T12:19:40",
+      "column": "city",
+      "parameters": {
+        "column": "city",
+        "strategy": "mode",
+        "fill_value": "Warszawa",
+        "affected_columns": [
+          "city"
+        ]
+      },
+      "rows_before": 15,
+      "rows_after": 15,
+      "affected_rows": 1,
+      "affected_values": 1,
+      "description": "Wypełniono 1 braków w kolumnie „city” strategią „mode” (wartość: Warszawa)."
+    },
+    {
+      "operation": "convert_invalid_values",
+      "timestamp": "2026-12-09T12:19:40",
+      "column": "age",
+      "parameters": {
+        "column": "age",
+        "invalid_policy": "to_nan",
+        "affected_columns": [
+          "age"
+        ]
+      },
+      "rows_before": 15,
+      "rows_after": 15,
+      "affected_rows": 2,
+      "affected_values": 2,
+      "description": "Skonwertowano kolumnę „age” do liczb; 2 wartości nieprawidłowych zamieniono na braki."
+    },
+    {
+      "operation": "fill_missing_values",
+      "timestamp": "2026-12-09T12:19:40",
+      "column": "age",
+      "parameters": {
+        "column": "age",
+        "strategy": "median",
+        "fill_value": 36.0,
+        "affected_columns": [
+          "age"
+        ]
+      },
+      "rows_before": 15,
+      "rows_after": 15,
+      "affected_rows": 2,
+      "affected_values": 2,
+      "description": "Wypełniono 2 braków w kolumnie „age” strategią „median” (wartość: 36.0)."
+    },
+    {
+      "operation": "remove_duplicates",
+      "timestamp": "2026-12-09T12:19:40",
+      "column": null,
+      "parameters": {
+        "subset": [
+          "id",
+          "age",
+          "income",
+          "score",
+          "city"
+        ],
+        "affected_columns": [
+          "id",
+          "age",
+          "income",
+          "score",
+          "city"
+        ]
+      },
+      "rows_before": 15,
+      "rows_after": 13,
+      "affected_rows": 2,
+      "affected_values": 2,
+      "description": "Usunięto 2 duplikatów wierszy (klucz: id, age, income, score, city)."
+    },
+    {
+      "operation": "clip_outliers",
+      "timestamp": "2026-12-09T12:19:40",
+      "column": "income",
+      "parameters": {
+        "column": "income",
+        "factor": 1.5,
+        "lower_bound": 1850.0,
+        "upper_bound": 12650.0,
+        "affected_columns": [
+          "income"
+        ]
+      },
+      "rows_before": 13,
+      "rows_after": 13,
+      "affected_rows": 2,
+      "affected_values": 2,
+      "description": "Przycięto 2 wartości w kolumnie „income” do granic [1850, 12650]."
+    },
+    {
+      "operation": "clip_outliers",
+      "timestamp": "2026-12-09T12:19:40",
+      "column": "score",
+      "parameters": {
+        "column": "score",
+        "factor": 1.5,
+        "lower_bound": 40.0,
+        "upper_bound": 112.0,
+        "affected_columns": [
+          "score"
+        ]
+      },
+      "rows_before": 13,
+      "rows_after": 13,
+      "affected_rows": 2,
+      "affected_values": 2,
+      "description": "Przycięto 2 wartości w kolumnie „score” do granic [40, 112]."
+    }
+  ]
+}

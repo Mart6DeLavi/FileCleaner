@@ -1,0 +1,26 @@
+RAPORT PROFILU DANYCH
+============================================================
+Zbiór: sample_quality_issues.csv
+Wiersze: 13
+Kolumny: 5
+Brakujące wartości: 0 (0.00%)
+Duplikaty: 0 (0.00%)
+Wartości odstające (IQR): 0
+Ocena jakości: 100.00/100 (Bardzo dobra)
+
+PROFIL KOLUMN
+------------------------------------------------------------
+* id [int64, numeryczna] – kompletne: 13, braki: 0 (0.00%), unikalne: 13
+    średnia=8.0, mediana=8.0, odch.std=4.377975178854566, min=1.0, max=15.0, Q25=5.0, Q50=8.0, Q75=11.0
+    dominanta=1 (częstość: 1)
+* age [float64, numeryczna] – kompletne: 13, braki: 0 (0.00%), unikalne: 11
+    średnia=36.61538461538461, mediana=36.0, odch.std=7.773228217611838, min=25.0, max=51.0, Q25=31.0, Q50=36.0, Q75=42.0
+    dominanta=36.0 (częstość: 3)
+* income [float64, numeryczna] – kompletne: 13, braki: 0 (0.00%), unikalne: 12
+    średnia=7534.615384615385, mediana=6400.0, odch.std=2597.3050628956908, min=4800.0, max=12650.0, Q25=5900.0, Q50=6400.0, Q75=8600.0
+    dominanta=12650.0 (częstość: 2)
+* score [int64, numeryczna] – kompletne: 13, braki: 0 (0.00%), unikalne: 13
+    średnia=75.38461538461539, mediana=75.0, odch.std=17.49065684653029, min=40.0, max=112.0, Q25=67.0, Q50=75.0, Q75=85.0
+    dominanta=88 (częstość: 1)
+* city [object, kategoryczna] – kompletne: 13, braki: 0 (0.00%), unikalne: 5
+    dominanta=Warszawa (częstość: 6)

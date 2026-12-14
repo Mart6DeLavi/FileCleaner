@@ -1,0 +1,13 @@
+id;age;income;city;education
+1;25;5000;Warszawa;wyższe
+2;;6200;Kraków;średnie
+3;31;;Warszawa;wyższe
+4;42;7800;;wyższe
+5;29;5400;Gdańsk;
+6;;6100;Warszawa;średnie
+7;38;;Kraków;wyższe
+8;47;7200;;średnie
+9;;5600;Warszawa;wyższe
+10;33;;Gdańsk;średnie
+11;51;6400;Kraków;wyższe
+12;36;8300;Warszawa;wyższe
